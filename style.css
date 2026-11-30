@@ -1,0 +1,522 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+    body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(circle at 15% 15%, rgba(255, 255, 255, 0.08), transparent 25%),
+        radial-gradient(circle at 85% 85%, rgba(255, 255, 255, 0.06), transparent 25%),
+        linear-gradient(135deg, #181f2f, #26344d, #34445f);
+
+    color: #1e293b;
+    padding: 40px 20px;
+}
+
+/* =========================================================
+   MAIN PAGE
+========================================================= */
+
+.page {
+    max-width: 950px;
+    margin: auto;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    margin-bottom: 30px;
+    animation: slideDown 0.7s ease;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+
+    background: linear-gradient(135deg, #6366f1, #ec4899);
+
+    box-shadow:
+        0 10px 30px rgba(99, 102, 241, 0.45);
+
+    font-size: 28px;
+}
+
+.header h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.header p {
+    margin-top: 5px;
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   REGISTRATION CARD
+========================================================= */
+
+.registration-card {
+    background: rgba(255, 255, 255, 0.95);
+
+    border-radius: 28px;
+
+    padding: 40px;
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.35);
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+
+    animation: cardAppear 0.8s ease;
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Decorative top line */
+
+.registration-card::before {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #6366f1,
+        #8b5cf6,
+        #ec4899,
+        #f97316
+    );
+}
+
+
+/* =========================================================
+   CARD HEADING
+========================================================= */
+
+.card-heading {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    margin-bottom: 35px;
+}
+
+.card-heading span {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    color: white;
+    font-weight: bold;
+
+    background: linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+
+    box-shadow:
+        0 8px 20px rgba(99, 102, 241, 0.35);
+}
+
+.card-heading h2 {
+    font-size: 22px;
+    color: #111827;
+}
+
+.card-heading p {
+    margin-top: 4px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 9px;
+
+    font-weight: 600;
+    font-size: 14px;
+
+    color: #334155;
+}
+
+.form-group label i {
+    color: #6366f1;
+    margin-right: 7px;
+}
+
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+.input-box {
+    position: relative;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+
+    padding: 15px 16px;
+
+    border: 2px solid #e2e8f0;
+
+    border-radius: 13px;
+
+    outline: none;
+
+    font-size: 15px;
+
+    color: #1e293b;
+
+    background: #f8fafc;
+
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:hover,
+input[type="email"]:hover,
+select:hover,
+textarea:hover {
+    border-color: #a5b4fc;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+
+    border-color: #6366f1;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 4px rgba(99, 102, 241, 0.10);
+
+    transform: translateY(-1px);
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+
+/* =========================================================
+   TWO COLUMN LAYOUT
+========================================================= */
+
+.two-column {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+
+/* =========================================================
+   AGREEMENT
+========================================================= */
+
+.agreement {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 10px;
+
+    padding: 15px;
+
+    margin-top: 5px;
+    margin-bottom: 25px;
+
+    border-radius: 12px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+}
+
+.agreement input {
+    width: 17px;
+    height: 17px;
+
+    margin-top: 2px;
+
+    accent-color: #6366f1;
+}
+
+.agreement label {
+    font-size: 13px;
+    color: #64748b;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   REGISTER BUTTON
+========================================================= */
+
+.register-btn {
+
+    width: 100%;
+
+    border: none;
+
+    padding: 17px 22px;
+
+    border-radius: 14px;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6366f1,
+            #8b5cf6,
+            #ec4899
+        );
+
+    box-shadow:
+        0 12px 30px rgba(99, 102, 241, 0.35);
+
+    transition: all 0.3s ease;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.register-btn::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -100%;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.3),
+        transparent
+    );
+
+    transition: 0.6s;
+}
+
+.register-btn:hover::before {
+    left: 100%;
+}
+
+.register-btn:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 18px 35px rgba(99, 102, 241, 0.45);
+}
+
+.register-btn:active {
+    transform: translateY(0);
+}
+
+.register-btn i {
+    transition: transform 0.3s ease;
+}
+
+.register-btn:hover i {
+    transform: translateX(5px);
+}
+
+
+/* =========================================================
+   SECURITY NOTE
+========================================================= */
+
+.secure-note {
+
+    margin-top: 22px;
+
+    text-align: center;
+
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+.secure-note i {
+    color: #22c55e;
+    margin-right: 5px;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 22px;
+
+    color: #cbd5e1;
+
+    font-size: 13px;
+
+    padding: 0 5px;
+}
+
+.footer i {
+    color: #4ade80;
+    margin-right: 5px;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes slideDown {
+
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes cardAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* =========================================================
+   MOBILE RESPONSIVE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .header {
+        margin-bottom: 20px;
+    }
+
+    .logo {
+        width: 52px;
+        height: 52px;
+        font-size: 22px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .header p {
+        font-size: 13px;
+    }
+
+    .registration-card {
+        padding: 25px 20px;
+        border-radius: 22px;
+    }
+
+    .card-heading {
+        margin-bottom: 28px;
+    }
+
+    .two-column {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+}

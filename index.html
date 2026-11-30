@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Portal</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+<div class="page">
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+        <div>
+            <h1>Student Registration Portal</h1>
+
+            <p>
+                Create your student profile and begin your academic journey
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- REGISTRATION CARD -->
+
+    <div class="registration-card">
+
+        <div class="card-heading">
+
+            <span>01</span>
+
+            <div>
+                <h2>Student Information</h2>
+
+                <p>
+                    Please enter your details carefully
+                </p>
+            </div>
+
+        </div>
+
+
+        <form action="register.php"
+              method="POST"
+              id="registrationForm">
+
+
+            <!-- ==================================================
+                 PERSONAL DETAILS
+            ================================================== -->
+
+            <div class="section-title">
+
+                <i class="fa-solid fa-user"></i>
+
+                <div>
+                    <h3>Personal Details</h3>
+
+                    <p>
+                        Basic information about the student
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- FIRST / MIDDLE / LAST NAME -->
+
+            <div class="three-column">
+
+                <div class="form-group">
+
+                    <label>
+                        First Name
+                    </label>
+
+                    <input
+                        type="text"
+                        name="first_name"
+                        placeholder="Enter first name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Middle Name
+                    </label>
+
+                    <input
+                        type="text"
+                        name="middle_name"
+                        placeholder="Enter middle name">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Last Name
+                    </label>
+
+                    <input
+                        type="text"
+                        name="last_name"
+                        placeholder="Enter last name"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <!-- DOB / GENDER / BLOOD GROUP -->
+
+            <div class="three-column">
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-calendar"></i>
+                        Date of Birth
+                    </label>
+
+                    <input
+                        type="date"
+                        name="dob"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-venus-mars"></i>
+                        Gender
+                    </label>
+
+                    <select name="gender" required>
+
+                        <option value="">
+                            Select Gender
+                        </option>
+
+                        <option>Female</option>
+
+                        <option>Male</option>
+
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-droplet"></i>
+                        Blood Group
+                    </label>
+
+                    <select name="blood_group">
+
+                        <option value="">
+                            Select Blood Group
+                        </option>
+
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 COLLEGE DETAILS
+            ================================================== -->
+
+            <div class="section-title">
+
+                <i class="fa-solid fa-building-columns"></i>
+
+                <div>
+
+                    <h3>Academic Details</h3>
+
+                    <p>
+                        Enter your college and academic information
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- COLLEGE NAME -->
+
+            <div class="form-group">
+
+                <label>
+                    <i class="fa-solid fa-school"></i>
+                    College / University Name
+                </label>
+
+                <input
+                    type="text"
+                    name="college"
+                    placeholder="Enter your college or university name"
+                    required>
+
+            </div>
+
+
+            <!-- USN / ADMISSION YEAR -->
+
+            <div class="two-column">
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-id-card"></i>
+                        Student ID / USN
+                    </label>
+
+                    <input
+                        type="text"
+                        name="usn"
+                        placeholder="Enter your USN / Student ID"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-calendar-check"></i>
+                        Admission Year
+                    </label>
+
+                    <select name="admission_year" required>
+
+                        <option value="">
+                            Select Year
+                        </option>
+
+                        <option>2023</option>
+                        <option>2024</option>
+                        <option>2025</option>
+                        <option>2026</option>
+                        <option>2027</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSE / BRANCH / SEMESTER -->
+
+            <div class="three-column">
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-book"></i>
+                        Degree / Course
+                    </label>
+
+                    <select name="course" required>
+
+                        <option value="">
+                            Select Course
+                        </option>
+
+                        <option>BE</option>
+                        <option>BTech</option>
+                        <option>BCA</option>
+                        <option>MCA</option>
+                        <option>MTech</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-code"></i>
+                        Branch / Department
+                    </label>
+
+                    <select name="branch" required>
+
+                        <option value="">
+                            Select Branch
+                        </option>
+
+                        <option>Computer Science and Engineering</option>
+                        <option>Information Science</option>
+                        <option>Electronics and Communication</option>
+                        <option>Electrical and Electronics</option>
+                        <option>Mechanical Engineering</option>
+                        <option>Civil Engineering</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-layer-group"></i>
+                        Current Semester
+                    </label>
+
+                    <select name="semester" required>
+
+                        <option value="">
+                            Select Semester
+                        </option>
+
+                        <option>1st Semester</option>
+                        <option>2nd Semester</option>
+                        <option>3rd Semester</option>
+                        <option>4th Semester</option>
+                        <option>5th Semester</option>
+                        <option>6th Semester</option>
+                        <option>7th Semester</option>
+                        <option>8th Semester</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 CONTACT DETAILS
+            ================================================== -->
+
+            <div class="section-title">
+
+                <i class="fa-solid fa-address-book"></i>
+
+                <div>
+
+                    <h3>Contact Details</h3>
+
+                    <p>
+                        Provide your contact information
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- EMAIL / PHONE -->
+
+            <div class="two-column">
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-envelope"></i>
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="example@gmail.com"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-phone"></i>
+                        Mobile Number
+                    </label>
+
+                    <input
+                        type="text"
+                        name="phone"
+                        id="phone"
+                        placeholder="10-digit mobile number"
+                        maxlength="10"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <!-- ALTERNATE PHONE -->
+
+            <div class="form-group">
+
+                <label>
+                    <i class="fa-solid fa-phone-volume"></i>
+                    Alternate Mobile Number
+                </label>
+
+                <input
+                    type="text"
+                    name="alternate_phone"
+                    placeholder="Enter alternate mobile number"
+                    maxlength="10">
+
+            </div>
+
+
+            <!-- ==================================================
+                 ADDRESS
+            ================================================== -->
+
+            <div class="section-title">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div>
+
+                    <h3>Address Details</h3>
+
+                    <p>
+                        Enter your residential address
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ADDRESS -->
+
+            <div class="form-group">
+
+                <label>
+                    Complete Address
+                </label>
+
+                <textarea
+                    name="address"
+                    placeholder="Enter your complete residential address"
+                    required></textarea>
+
+            </div>
+
+
+            <!-- CITY / STATE / PINCODE -->
+
+            <div class="three-column">
+
+                <div class="form-group">
+
+                    <label>
+                        City
+                    </label>
+
+                    <input
+                        type="text"
+                        name="city"
+                        placeholder="Enter city"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        State
+                    </label>
+
+                    <select name="state" required>
+
+                        <option value="">
+                            Select State
+                        </option>
+
+                        <option>Karnataka</option>
+                        <option>Maharashtra</option>
+                        <option>Goa</option>
+                        <option>Kerala</option>
+                        <option>Tamil Nadu</option>
+                        <option>Andhra Pradesh</option>
+                        <option>Telangana</option>
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Pincode
+                    </label>
+
+                    <input
+                        type="text"
+                        name="pincode"
+                        maxlength="6"
+                        placeholder="6-digit pincode"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 PARENT / GUARDIAN DETAILS
+            ================================================== -->
+
+            <div class="section-title">
+
+                <i class="fa-solid fa-people-roof"></i>
+
+                <div>
+
+                    <h3>Parent / Guardian Details</h3>
+
+                    <p>
+                        Emergency and guardian information
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PARENT NAME -->
+
+            <div class="two-column">
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-user-group"></i>
+                        Parent / Guardian Name
+                    </label>
+
+                    <input
+                        type="text"
+                        name="parent_name"
+                        placeholder="Enter parent / guardian name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-phone"></i>
+                        Parent / Guardian Phone
+                    </label>
+
+                    <input
+                        type="text"
+                        name="parent_phone"
+                        placeholder="10-digit mobile number"
+                        maxlength="10"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 ADDITIONAL DETAILS
+            ================================================== -->
+
+            <div class="section-title">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <div>
+
+                    <h3>Additional Information</h3>
+
+                    <p>
+                        Additional information about the student
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- HOSTEL -->
+
+            <div class="two-column">
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-house"></i>
+                        Accommodation
+                    </label>
+
+                    <select name="accommodation">
+
+                        <option value="">
+                            Select Option
+                        </option>
+
+                        <option>Hostel</option>
+                        <option>Day Scholar</option>
+                        <option>PG / Rental</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        <i class="fa-solid fa-language"></i>
+                        Preferred Language
+                    </label>
+
+                    <select name="language">
+
+                        <option value="">
+                            Select Language
+                        </option>
+
+                        <option>English</option>
+                        <option>Kannada</option>
+                        <option>Hindi</option>
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- REMARKS -->
+
+            <div class="form-group">
+
+                <label>
+                    <i class="fa-solid fa-comment"></i>
+                    Remarks / Additional Information
+                </label>
+
+                <textarea
+                    name="remarks"
+                    placeholder="Enter any additional information if required"></textarea>
+
+            </div>
+
+
+            <!-- AGREEMENT -->
+
+            <div class="agreement">
+
+                <input
+                    type="checkbox"
+                    id="agree"
+                    required>
+
+                <label for="agree">
+
+                    I confirm that the information provided above is
+                    accurate and complete.
+
+                </label>
+
+            </div>
+
+
+            <!-- SUBMIT -->
+
+            <button type="submit"
+                    class="register-btn">
+
+                <span>
+                    Complete Registration
+                </span>
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+
+        </form>
+
+
+        <!-- SECURITY -->
+
+        <div class="secure-note">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            Your information is securely processed.
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <div class="footer">
+
+        <span>
+            © 2026 Student Registration Portal
+        </span>
+
+        <span>
+            <i class="fa-solid fa-circle-check"></i>
+            Registration Open
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
